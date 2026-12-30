@@ -884,6 +884,11 @@
   padding: 0.875em;
 }
 
+.doc .literalblock.output pre {
+  background: var(--doc-font-color);
+  color: var(--pre-background);
+}
+
 /* NEEDS REVIEW prevent pre in table from causing article to exceed bounds */
 .doc .listingblock.wrap pre > code,
 .doc .listingblock.wrap pre:not(.highlight),
